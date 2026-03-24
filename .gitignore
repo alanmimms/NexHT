@@ -1,0 +1,7 @@
+**/~*
+**/.~*
+datasheets+doc/
+symbols/
+hw/Library.bak
+hw/*.pdf
+fpga/*.vcd
